@@ -1,0 +1,8 @@
+# 出处: 《NVIDIA Jetson AI硬件开发实战：进阶篇》第3章 目标检测YOLO · 印刷第055页 (PDF第65页)
+# 上下文: 的数量和名称。 ／ 其中，数据集配置文件data.yaml 作为数据源，指定训练集和验证集的路径，以及类别
+
+# data.yaml示例
+train: dataset/train/images
+val: dataset/val/images
+nc: 80  # 类别数
+names: ['person', 'car', 'dog', 'cat', ...]  # 类别名称

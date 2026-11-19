@@ -1,0 +1,14 @@
+# 出处: 《NVIDIA Jetson AI硬件开发实战：进阶篇》第3章 目标检测YOLO · 印刷第056页 (PDF第66页)
+# 上下文: 下载数据集后，将其解压至一个目录中，如下所示。 ／ 一个检测轨道缝隙的YOLO 模型。
+
+dataset/
+    ├── train/
+    │    ├── images/
+    │    └── labels/
+    ├── val/
+    │    ├── images/
+    │    └── labels/
+    ├── test/
+    │    ├── images/
+    │    └── labels/
+    └── data.yaml

@@ -1,0 +1,4 @@
+# 出处: 《NVIDIA Jetson AI硬件开发实战：进阶篇》第5章 Jetson本地大模型 · 印刷第115页 (PDF第125页)
+# 上下文: 细心的读者会注意到下面这条错误提示，可以直接忽略它。 ／ 初次执行上述命令时，系统会自动生成公私钥，如图5-3 所示。
+
+Error: listen tcp 127.0.0.1:11434: bind: address already in use

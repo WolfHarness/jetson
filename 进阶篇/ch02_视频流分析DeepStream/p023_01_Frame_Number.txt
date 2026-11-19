@@ -1,0 +1,8 @@
+# 出处: 《NVIDIA Jetson AI硬件开发实战：进阶篇》第2章 视频流分析DeepStream · 印刷第023页 (PDF第33页)
+# 上下文: 在后台日志中，我们能够直观查看当前这个测试程序识别到的目标种类及其数量。 ／ 图2-7DeepStream 示例2
+
+Frame Number=1270 Number of Objects=16 Vehicle_count=13 Person_count=3
+Frame Number=1271 Number of Objects=15 Vehicle_count=12 Person_count=3
+Frame Number=1272 Number of Objects=14 Vehicle_count=11 Person_count=3
+Frame Number=1273 Number of Objects=16 Vehicle_count=13 Person_count=3
+Frame Number=1274 Number of Objects=18 Vehicle_count=15 Person_count=3

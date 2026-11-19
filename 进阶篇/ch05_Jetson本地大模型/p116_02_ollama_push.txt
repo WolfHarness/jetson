@@ -1,0 +1,4 @@
+# 出处: 《NVIDIA Jetson AI硬件开发实战：进阶篇》第5章 Jetson本地大模型 · 印刷第116页 (PDF第126页)
+# 上下文: 使用push 命令部署到本地Ollama 服务中，可参考如下命令。 ／ 部分国外模型通过国内网络可能无法直接访问，可以通过其他方式下载到本地，然后
+
+ollama push <model_name> <model_file_path>

@@ -1,0 +1,4 @@
+# 出处: 《NVIDIA Jetson AI硬件开发实战：进阶篇》第5章 Jetson本地大模型 · 印刷第122页 (PDF第132页)
+# 上下文: 配置好Modelfile 文件后，可以通过如下命令创建新模型。 ／ （2）创建模型
+
+ollama create my-llama -f ./Modelfile

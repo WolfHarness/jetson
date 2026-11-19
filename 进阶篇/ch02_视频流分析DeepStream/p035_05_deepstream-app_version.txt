@@ -1,0 +1,10 @@
+# 出处: 《NVIDIA Jetson AI硬件开发实战：进阶篇》第2章 视频流分析DeepStream · 印刷第035页 (PDF第45页)
+# 上下文: 如果按照本章前文的介绍正确配置DeepStream，执行上述命令后会获得以下版本信息。 ／ 可以执行以下命令查看CUDA 版本号。
+
+deepstream-app version 6.3.0
+DeepStreamSDK 6.3.0
+CUDA Driver Version: 11.4
+CUDA Runtime Version: 11.4
+TensorRT Version: 8.5
+cuDNN Version: 8.6
+libNVWarp360 Version: 2.0.1d3

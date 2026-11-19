@@ -1,0 +1,14 @@
+# 出处: 《NVIDIA Jetson AI硬件开发实战：进阶篇》第3章 目标检测YOLO · 印刷第54-55页 (PDF第64页, PDF第65页)
+# 上下文: 通常，完整的数据集目录结构如下： ／ 占比20%，以确保测试集有足够数据准确评估模型。
+
+dataset/
+    ├── train/
+    │    ├── images/
+    │    └── labels/
+    ├── val/
+    │    ├── images/
+    │    └── labels/
+    ├── test/
+    │    ├── images/
+    │    └── labels/
+    └── data.yaml

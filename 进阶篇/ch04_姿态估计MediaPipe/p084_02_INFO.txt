@@ -1,0 +1,4 @@
+# 出处: 《NVIDIA Jetson AI硬件开发实战：进阶篇》第4章 姿态估计MediaPipe · 印刷第084页 (PDF第94页)
+# 上下文: 当第一次运行MediaPipe 程序时，可能会出现以下提示信息： ／ 仿生机械手同步执行任务。
+
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.

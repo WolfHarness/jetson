@@ -1,0 +1,4 @@
+# 出处: 《NVIDIA Jetson AI硬件开发实战：进阶篇》第5章 Jetson本地大模型 · 印刷第115页 (PDF第125页)
+# 上下文: 手动启动Ollama 服务，命令如下所示。 ／ 自动启动Ollama 服务。
+
+ollama serve

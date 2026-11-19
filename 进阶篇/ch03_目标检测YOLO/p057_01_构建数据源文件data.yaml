@@ -1,0 +1,10 @@
+# 出处: 《NVIDIA Jetson AI硬件开发实战：进阶篇》第3章 目标检测YOLO · 印刷第057页 (PDF第67页)
+# 上下文: 构建数据源文件data.yaml，格式如下：
+
+train: train/images       # 训练集图像路径
+val: valid/images         # 验证集图像路径
+test: test/images         # 测试集图像路径
+
+# 类别数量和名称
+nc: 4                     # 类别数量
+names: ['crack', 'large-gap', 'medium-gap', 'small gap']  # 类别名称

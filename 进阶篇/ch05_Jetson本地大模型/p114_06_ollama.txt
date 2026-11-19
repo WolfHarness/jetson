@@ -1,0 +1,4 @@
+# 出处: 《NVIDIA Jetson AI硬件开发实战：进阶篇》第5章 Jetson本地大模型 · 印刷第114页 (PDF第124页)
+# 上下文: 或 ／ 也可以使用如下命令查看Ollama 帮助信息。
+
+ollama -h

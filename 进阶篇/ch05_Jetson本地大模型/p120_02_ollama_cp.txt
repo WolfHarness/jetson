@@ -1,0 +1,4 @@
+# 出处: 《NVIDIA Jetson AI硬件开发实战：进阶篇》第5章 Jetson本地大模型 · 印刷第120页 (PDF第130页)
+# 上下文: 参考如下命令，将Qwen 2:1.5B 复制为新的模型My-Q wen2:1.5B。 ／  DESTINATION：为目标模型名称。
+
+ollama cp qwen2:1.5b my-qwen2:1.5b

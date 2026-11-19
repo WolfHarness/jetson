@@ -1,0 +1,4 @@
+# 出处: 《NVIDIA Jetson AI硬件开发实战：进阶篇》第3章 目标检测YOLO · 印刷第054页 (PDF第64页)
+# 上下文: 式如下： ／ 每个图像对应一个标签文件，标注图像中物体的类别、位置等信息。标注文本内容格
+
+class_id x_center y_center width height

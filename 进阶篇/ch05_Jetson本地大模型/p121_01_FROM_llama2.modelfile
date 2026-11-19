@@ -1,0 +1,9 @@
+# 出处: 《NVIDIA Jetson AI硬件开发实战：进阶篇》第5章 Jetson本地大模型 · 印刷第121页 (PDF第131页)
+# 上下文: Modelfile 文件格式参考如下： ／ 的create 命令可创建一个新模型。
+
+FROM llama2
+PARAMETER temperature 0.7
+PARAMETER top_p 0.9
+SYSTEM """
+You are a helpful AI assistant specialized in coding.
+"""
